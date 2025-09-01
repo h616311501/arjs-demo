@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <!-- 从public/index.html引用src目录下的文件 -->
+    <script src="/assets/js/aframe.min.js"></script>
+    <script src="/assets/js/aframe-ar.js"></script>
+    
+    <body style="margin: 0; overflow: hidden;">
+        <a-scene embedded arjs>
+            <a-marker preset="hiro">
+                <a-entity
+                    position="0 0 0"
+                    scale="0.05 0.05 0.05"
+                    gltf-model="/assets/gltf/book/scene.gltf"
+                ></a-entity>
+            </a-marker>
+            <a-entity camera></a-entity>
+        </a-scene>
+    </body>
+</html>
